@@ -38,6 +38,9 @@ For those games where only one person has to have the game, but your peers need 
 - [Crawl](https://store.steampowered.com/app/293780/Crawl/)
 
 ## Installed games
+## Companion Sites (Fan-Maintained)
+
+- [Meccha Chameleon Atlas](https://mecchachameleon.art/) — Fan-maintained hide-spots reference, paint-match notes, and seeker counter-tips for the paint-based hide-and-seek game Meccha Chameleon.
 
 Here a list for multiplayer games that are installed, like, from steam, epic, etc...
 
