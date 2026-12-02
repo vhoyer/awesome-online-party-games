@@ -10,6 +10,7 @@ You know, when you just wanna have fun with your peers through the internet. Aft
 - [Codenames](https://codenames.game/)
 - [Haxball](https://haxball.com/)
 - [Hanabi](https://hanabi.cards/)
+- [CheckersClub](https://checkersclub.com/) (two-player checkers and draughts)
 
 ## Browser client native host games
 
